@@ -20,11 +20,13 @@ Depois limpar e recarregar o yum:
 `yum check-update`
 
 
+
 Instalando pacotes, samba, squid, kerberos:
 
 `yum -y install krb5-workstation krb5-libs squid `
 
 `yum -y install samba3 samba3-client samba3-debuginfo samba3-doc samba3-utils samba3-winbind`
+
 
 
 Editar o /etc/nsswitch.conf:
@@ -38,11 +40,13 @@ Editar o /etc/nsswitch.conf:
 `hosts:      files winbind dns`
 
 
+
 Habilitar os pacotes no chkconfig:
 
 `chkconfig smb on`
 
 `chkconfig squid on`
+
 
 
 Checar as permissões:
@@ -55,6 +59,7 @@ Checar as permissões:
 
 
 a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
+
 
 
 
