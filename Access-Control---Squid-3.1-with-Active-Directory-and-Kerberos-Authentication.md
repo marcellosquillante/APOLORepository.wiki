@@ -20,8 +20,7 @@ Depois limpar e recarregar o yum:
 `yum check-update`
 
 
-
-Instalando pacotes, samba, squid, kerberos:
+**Instalando pacotes, samba, squid, kerberos:**
 
 `yum -y install krb5-workstation krb5-libs squid `
 
@@ -29,7 +28,7 @@ Instalando pacotes, samba, squid, kerberos:
 
 
 
-Editar o /etc/nsswitch.conf:
+**Editar o /etc/nsswitch.conf:**
 
 `passwd:     files winbind`
 
@@ -41,7 +40,7 @@ Editar o /etc/nsswitch.conf:
 
 
 
-Habilitar os pacotes no chkconfig:
+**Habilitar os pacotes no chkconfig:**
 
 `chkconfig smb on`
 
@@ -49,7 +48,7 @@ Habilitar os pacotes no chkconfig:
 
 
 
-Checar as permissões:
+**Checar as permissões:**
 
 `chmod 750 /var/lib/samba/winbindd_privileged/`
 
@@ -63,7 +62,7 @@ a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 
 
-Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:
+**Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:**
 
 
 
