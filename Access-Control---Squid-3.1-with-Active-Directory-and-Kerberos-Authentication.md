@@ -52,3 +52,13 @@ Checar as permissões:
 `chgrp squid /var/lib/samba/winbindd_privileged/`
 
 `ls -la in /var/lib/samba/winbindd_privileged/`
+
+
+a saída deverá ser essa:
+
+srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe
+
+
+Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:
+
+
