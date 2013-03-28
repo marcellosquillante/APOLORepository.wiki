@@ -77,3 +77,5 @@ File: [smb.conf](https://github.com/marcellosquillante/AccessControl/blob/master
 File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/master/squid.conf)
 
 
+### WINDOWS 2008 SERVER (Domain Controller)
+
