@@ -11,7 +11,7 @@ Vou partir do princípio que o Active Directory (Windows Server 2008),CentOS 6, 
 
 Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo:
 
-Download: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
+File: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
 
 Depois limpar e recarregar o yum:
 
@@ -64,7 +64,7 @@ a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 **Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:**
 
-Download: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
+File: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
 
 
 
