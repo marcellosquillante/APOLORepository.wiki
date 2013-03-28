@@ -40,8 +40,15 @@ Editar o /etc/nsswitch.conf:
 
 Habilitar os pacotes no chkconfig:
 
-``
+`chkconfig smb on`
+
+`chkconfig squid on`
+
 
 Checar as permissões:
 
-``
+`chmod 750 /var/lib/samba/winbindd_privileged/`
+
+`chgrp squid /var/lib/samba/winbindd_privileged/`
+
+`ls -la in /var/lib/samba/winbindd_privileged/`
