@@ -64,6 +64,7 @@ a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 **Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:**
 
+Download: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
 
 
 
