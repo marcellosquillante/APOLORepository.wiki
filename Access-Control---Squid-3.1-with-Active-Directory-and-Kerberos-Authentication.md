@@ -67,4 +67,13 @@ a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 File: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
 
 
+**Configurar o Samba, editar o /etc/samba/smb.conf e colar isso:**
+
+File: [smb.conf](https://github.com/marcellosquillante/AccessControl/blob/master/smb.conf)
+
+
+**Configurar o squid, editar o /etc/squid/squid.conf e colar isso:**
+
+File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/master/squid.conf)
+
 
