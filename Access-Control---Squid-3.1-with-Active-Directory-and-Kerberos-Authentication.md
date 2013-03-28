@@ -29,7 +29,14 @@ Instalando pacotes, samba, squid, kerberos:
 
 Editar o /etc/nsswitch.conf:
 
-``
+`passwd:     files winbind`
+
+`shadow:     files`
+
+`group:      files winbind`
+
+`hosts:      files winbind dns`
+
 
 Habilitar os pacotes no chkconfig:
 
