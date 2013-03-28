@@ -79,3 +79,31 @@ File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/mast
 
 ### WINDOWS 2008 SERVER (Domain Controller)
 
+
+Criar uma "OU" chamada ProxyLimits?. ( Obs: pode criar está OU em qualquer lugar )
+OU=ProxyLimits
+
+
+**Criar os seguintes grupos de velocidade ( Obs: os grupos deverão ter os mesmos nomes do que os abaixo relacionados):**
+
+`BANDWIDTH_100K`
+
+`BANDWIDTH_200K`
+
+`BANDWIDTH_300K`
+
+`BANDWIDTH_400K`
+
+`BANDWIDTH_500K`
+
+`BANDWIDTH_600K`
+
+`BANDWIDTH_700K`
+
+`BANDWIDTH_800K`
+
+`BANDWIDTH_900K`
+
+`BANDWIDTH_1000K`
+
+
