@@ -12,3 +12,29 @@ Vou partir do princípio que o Active Directory (Windows Server 2008),CentOS 6, 
 Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo:
 
 Download: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
+
+Depois limpar e recarregar o yum:
+
+`yum clean all`
+
+`yum check-update`
+
+
+Instalando pacotes, samba, squid, kerberos:
+
+`yum -y install krb5-workstation krb5-libs squid `
+
+`yum -y install samba3 samba3-client samba3-debuginfo samba3-doc samba3-utils samba3-winbind`
+
+
+Editar o /etc/nsswitch.conf:
+
+``
+
+Habilitar os pacotes no chkconfig:
+
+``
+
+Checar as permissões:
+
+``
