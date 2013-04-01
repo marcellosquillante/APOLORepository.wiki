@@ -64,7 +64,7 @@ File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/maste
 
 `dbName = mysar`
 
-**We can configure the directory /var/www/html/mysar/smarty-tmp to be write for process of server web. This can be done, executing the following command, as root**
+**We can configure the directory /var/www/html/mysar/smarty-tmp to be write for process from server web. This can be done, executing the following command, as root**
 
 `chown apache /var/www/html/mysar/smarty-tmp`
 
