@@ -13,14 +13,14 @@ Update the sernet samba repository, and edit file /etc/yum.repos.d/sernet-samba.
 
 File: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
 
-Depois limpar e recarregar o yum
+Clean and reload yum
 
 `yum clean all`
 
 `yum check-update`
 
 
-**Instalando pacotes, samba, squid, kerberos**
+**Installing packages, samba, squid, kerberos**
 
 `yum -y install krb5-workstation krb5-libs squid `
 
@@ -28,7 +28,7 @@ Depois limpar e recarregar o yum
 
 
 
-**Editar o /etc/nsswitch.conf**
+**Edit /etc/nsswitch.conf**
 
 `passwd:     files winbind`
 
@@ -40,7 +40,7 @@ Depois limpar e recarregar o yum
 
 
 
-**Habilitar os pacotes no chkconfig**
+**Enable chkconfig packages**
 
 `chkconfig smb on`
 
@@ -48,7 +48,7 @@ Depois limpar e recarregar o yum
 
 
 
-**Checar as permissões**
+**Check permissions**
 
 `chmod 750 /var/lib/samba/winbindd_privileged/`
 
@@ -57,22 +57,21 @@ Depois limpar e recarregar o yum
 `ls -la in /var/lib/samba/winbindd_privileged/`
 
 
-a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
+the output must be this : _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 
 
-
-**Configurar o Kerberos, editar o /etc/krb5.conf e colar isso**
+**Configuring Kerberos, edit /etc/krb5.conf and past this**
 
 File: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
 
 
-**Configurar o Samba, editar o /etc/samba/smb.conf e colar isso**
+**Configuring Samba, edit /etc/samba/smb.conf and past this**
 
 File: [smb.conf](https://github.com/marcellosquillante/AccessControl/blob/master/smb.conf)
 
 
-**Configurar o squid, editar o /etc/squid/squid.conf e colar isso**
+**Configuring squid, edit /etc/squid/squid.conf and past this**
 
 File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/master/squid.conf)
 
@@ -80,7 +79,7 @@ File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/mast
 ### WINDOWS 2008 SERVER (Domain Controller)
 
 
-Criar uma "OU" chamada ProxyLimits?. ( Obs: pode criar está OU em qualquer lugar )
+Create a "OU" named ProxyLimits?. ( Obs: can create this OU in anywhere)
 OU=ProxyLimits
 
 
