@@ -4,7 +4,7 @@ _**Install MySQL Squid Access Report on Centos 6**_
 
 `yum install httpd -y`
 
-### Install PHP 5.3 and the others packages
+### Install PHP 5.3 and others packages
 
 **Update yum repository and install php**
 
