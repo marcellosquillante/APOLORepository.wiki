@@ -1,4 +1,4 @@
-Atenção o visible hostname do squid, o netbios name do samba e os nomes registrados nos Browsers deverão ter sempre o mesmo nome, não pode ser IP, ou FQDN
+Warning:  The visible hostname of squid, the netbios name of samba and the registered names in Browsers must be have always the same name, cannot be IP, or FQDN
 
 ex:
 `netbios name = Proxy` 
