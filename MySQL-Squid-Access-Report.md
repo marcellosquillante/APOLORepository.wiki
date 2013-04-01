@@ -1,16 +1,16 @@
-_**Instalar o MySQL Squid Access Report no Centos 6**_
+_**Install MySQL Squid Access Report on Centos 6**_
 
-### Instalar o servidor apache
+### Install server apache
 
 `yum install httpd -y`
 
-### Instalar o PHP 5.3 e seus outros pacotes
+### Install PHP 5.3 and the others packages
 
-**Atualizar o repositório yum e instalar o php**
+**Update yum repository and install php**
 
 `yum install php php-mysql`
 
-**Baixar, instalar o MySAR e reiniciar o apache**
+**Download, Install MySAR and restart apache**
 
 `wget http://sourceforge.net/projects/mysar/files/latest/download`
 
@@ -22,31 +22,31 @@ _**Instalar o MySQL Squid Access Report no Centos 6**_
 
 `service httpd start`
 
-**Editar o arquivo /var/www/html/mysar/etc/mysar.apache Mude-o para**
+**Edit file /var/www/html/mysar/etc/mysar.apache and change it for**
 
 `Alias /mysar /var/www/html/mysar/www`
 
-**Criar um link para o httpd conf**
+**Create a link for httpd conf**
 
 `ln -s /var/www/html/mysar/etc/mysar.apache /etc/httpd/conf.d/mysar.conf`
 
-**Reiniciar o servidor apache**
+**Restart server apache**
 
 `service httpd restart`
 
-**Acessar com o seguinte endereço**
+**To access application, click on follow address**
 
 `http://localhost/mysar`
 
-**Dê permissão de acesso no servidor mysql para o mysar**
+**Give access permission in mysql server to mysar**
 
 `grant all privileges on mysar.* to 'mysar'@'proxy.seudominio.com.br' identified by 'suaSenha';`
 
-**baixar o mysar.sql**
+**Download file mysar.sql**
 
 File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.sql)
 
-**Agora execute source mysar.sql para importar o sql**
+**Now execute the source mysar.sql for sql import**
 
 `source mysar.sql`
 
