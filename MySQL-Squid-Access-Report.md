@@ -57,8 +57,11 @@ File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/maste
 `vim /var/www/html/mysar/etc/config.ini`
 
 dbUser = mysar
+
 dbPass = SUASENHA
+
 dbHost = IPDOBANCO
+
 dbName = mysar
 
 Podemos configurar o diretório /var/www/html/mysar/smarty-tmp para ser escrito pelo processo do servidor web. Isso pode ser feito executando o seguinte, como root
