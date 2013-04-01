@@ -1,0 +1,1 @@
+**Instalar o MySQL Squid Access Report no Centos 6**
