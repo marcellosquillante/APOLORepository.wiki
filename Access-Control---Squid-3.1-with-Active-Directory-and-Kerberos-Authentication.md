@@ -156,3 +156,13 @@ Alteração do script de grupos para funcionar o trabalho com grupos do active d
 O arquivo fica localizado em /usr/lib/squid/wbinfo_group.pl
 
 File: [wbinfo_group.pl](https://github.com/marcellosquillante/AccessControl/blob/master/wbinfo_group.pl)
+
+
+**Script para regerar o keytab**
+
+Criar o arquivo .sh
+
+`vim /etc/squid/refresh_keytab.sh`
+
+File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/blob/master/refresh_keytab.sh)
+
