@@ -5,9 +5,9 @@ ex:
 
 `visible_hostname Proxy`
 
-Vou partir do princípio que o Active Directory (Windows Server 2008),CentOS 6, NTP, estão instalados corretamente
+I will assume that Active Directory (Windows Server 2008), CentOS 6, NTP, that are correctly installed.
 
-### Máquina do Proxy (CentOS 6)
+### Proxy Machine (CentOS 6)
 
 Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo
 
