@@ -71,3 +71,11 @@ Podemos configurar o diretório /var/www/html/mysar/smarty-tmp para ser escrito 
 `chmod o+rwx /var/www/html/mysar/smarty-tmp`
 
 `rm -rf /var/www/html/mysar/www/install`
+
+Criar um novo arquivo /var/www/html/mysar/etc/mysar.cron
+
+`rm -f /var/www/html/mysar/etc/mysar.cron`
+
+`vim /var/www/html/mysar/etc/mysar.cron`
+
+File: [https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron](mysar.cron)
