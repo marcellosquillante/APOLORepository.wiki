@@ -44,7 +44,7 @@ _**Install MySQL Squid Access Report on Centos 6**_
 
 **Download file mysar.sql**
 
-File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.sql)
+File: [mysar.sql](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/mysar.sql)
 
 **Now execute the source mysar.sql for sql import**
 
@@ -78,7 +78,7 @@ Create a new file /var/www/html/mysar/etc/mysar.cron
 
 `vim /var/www/html/mysar/etc/mysar.cron`
 
-File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron)
+File: [mysar.cron](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/mysar.cron)
 
 **Install the package vixie-cron(é usado por crontab - cron.d) and make link**
 
