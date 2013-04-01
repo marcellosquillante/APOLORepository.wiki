@@ -84,7 +84,7 @@ Criar uma "OU" chamada ProxyLimits?. ( Obs: pode criar está OU em qualquer luga
 OU=ProxyLimits
 
 
-**Criar os seguintes grupos de velocidade ( Obs: os grupos deverão ter os mesmos nomes do que os abaixo relacionados):**
+**Criar os seguintes grupos de velocidade ( Obs: os grupos deverão ter os mesmos nomes do que os abaixo relacionados)**
 
 `BANDWIDTH_100K`
 
