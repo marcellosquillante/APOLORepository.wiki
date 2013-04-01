@@ -179,9 +179,9 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 
 **Configuring your squid in internet explorer or another browser on you preference**
 
-host: proxy e a porta é 3128
+host: proxy and door is 3128
 
-**Inicializar o squid e os outros serviços**
+**Initialize squid and the others services**
 
 `service smb start`
 
