@@ -177,7 +177,7 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 
 `5 0 * * * /etc/squid/refresh_keytab.sh`
 
-**Configurar seu squid no internet explorer ou outro navegador de sua preferência**
+**Configuring your squid in internet explorer or another browser on you preference**
 
 host: proxy e a porta é 3128
 
