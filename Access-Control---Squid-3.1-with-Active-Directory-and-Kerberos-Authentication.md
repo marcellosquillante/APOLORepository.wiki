@@ -83,7 +83,7 @@ Create a "OU" named ProxyLimits?. ( Obs: can create this OU in anywhere)
 OU=ProxyLimits
 
 
-**Criar os seguintes grupos de velocidade ( Obs: os grupos deverão ter os mesmos nomes do que os abaixo relacionados)**
+**Create the bandwidth groups ( Obs: these groups must have the same names that following below)**
 
 `BANDWIDTH_100K`
 
@@ -105,13 +105,11 @@ OU=ProxyLimits
 
 `BANDWIDTH_1000K`
 
+Move the users and groups for your bandwidth group
 
-Mover os usuários ou grupos para o seu grupo de velocidade
+### Proxy Machine (CentOS 6) again
 
-
-### Máquina do Proxy (CentOS 6) novamente
-
-**Inicializar serviços**
+**Initialize the services**
 
 `service smb start`
 
