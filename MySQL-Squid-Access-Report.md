@@ -42,8 +42,30 @@ _**Instalar o MySQL Squid Access Report no Centos 6**_
 
 `grant all privileges on mysar.* to 'mysar'@'proxy.seudominio.com.br' identified by 'suaSenha';`
 
-**Criar mysar.sql**
-
-`vim mysar.sql`
+**baixar o mysar.sql**
 
 File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.sql)
+
+**Agora execute source mysar.sql para importar o sql**
+
+`source mysar.sql`
+
+**Após isso podemos configurar o config.ini**
+
+`cp /var/www/html/mysar/etc/config.ini.example /var/www/html/mysar/etc/config.ini`
+
+`vim /var/www/html/mysar/etc/config.ini`
+
+dbUser = mysar
+dbPass = SUASENHA
+dbHost = IPDOBANCO
+dbName = mysar
+
+Podemos configurar o diretório /var/www/html/mysar/smarty-tmp para ser escrito pelo processo do servidor web. Isso pode ser feito executando o seguinte, como root
+
+`chown apache /var/www/html/mysar/smarty-tmp`
+
+`chmod o+rwx /var/www/html/mysar/smarty-tmp`
+
+`rm -rf /var/www/html/mysar/www/install`
+
