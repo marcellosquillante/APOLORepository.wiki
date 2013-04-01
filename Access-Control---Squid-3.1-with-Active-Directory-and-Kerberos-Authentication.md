@@ -9,7 +9,7 @@ I will assume that Active Directory (Windows Server 2008), CentOS 6, NTP, are co
 
 ### Proxy Machine (CentOS 6)
 
-Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo
+Update the sernet samba repository, and edit file /etc/yum.repos.d/sernet-samba.repo , and past content below
 
 File: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
 
