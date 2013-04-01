@@ -1,6 +1,6 @@
 _**Instalar o MySQL Squid Access Report no Centos 6**_
 
-**Instalar o servidor apache**
+### Instalar o servidor apache
 
 `yum install httpd -y`
 
