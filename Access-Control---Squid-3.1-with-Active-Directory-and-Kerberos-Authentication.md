@@ -109,30 +109,30 @@ Move the users and groups for your bandwidth group
 
 ### Proxy Machine (CentOS 6) again
 
-**Initialize the services**
+**Initialize services**
 
 `service smb start`
 
 `service squid start`
 
 
-**Se quiser debugar o squid, faça isso**
+**If want debugging squid, make this**
 
 `service squid stop`
 
 `squid -d2 -N`
 
-`ctrl + C para finalizar`
+`ctrl + C for stop`
 
 
-**Verificar se tudo está funcionando e ingressar a máquina no domínio**
+**To verify if all are working and get into domain machine**
 
 `net ads join -U Administrator`
 
 
-**Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permissões do arquivo ou mova a chave para um diferente keytab e mude o init script**
+**Be sure that squid can read the keytab file: use a ACL, and change permissions from file or move the key for a different keytab and change init script**
 
-`kinit administrator@SEUDOMINIO.COM.BR`
+`kinit administrator@YOURDOMAIN.COM.BR`
 
 `net ads keytab add HTTP -U administrator`
 
