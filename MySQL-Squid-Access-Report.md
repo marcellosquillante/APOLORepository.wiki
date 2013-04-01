@@ -88,4 +88,4 @@ File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/mast
 
 `/etc/init.d/crond start`
 
-**Acesse o sistema através do link _http://localhost/mysar/_**
+**Acesse o sistema através do link _[http://localhost/mysar/](http://localhost/mysar/)_**
