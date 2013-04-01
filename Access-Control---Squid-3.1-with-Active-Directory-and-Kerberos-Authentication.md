@@ -12,7 +12,7 @@ I will assume that Active Directory (Windows Server 2008), CentOS 6, NTP, are co
 Update the sernet samba repository, and edit file /etc/yum.repos.d/sernet-samba.repo , and past content below
 
 File: [sernet-samba.repo]
-(https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/sernet-samba.repo)
+(https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/sernet-samba.repo)
 
 Clean and reload yum
 
@@ -64,17 +64,17 @@ the output must be this : _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 **Configuring Kerberos, edit /etc/krb5.conf and past this**
 
-File: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/krb5.conf)
+File: [krb5.conf](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/krb5.conf)
 
 
 **Configuring Samba, edit /etc/samba/smb.conf and past this**
 
-File: [smb.conf](https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/smb.conf)
+File: [smb.conf](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/smb.conf)
 
 
 **Configuring squid, edit /etc/squid/squid.conf and past this**
 
-File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/squid.conf)
+File: [squid.conf](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/squid.conf)
 
 
 ### WINDOWS 2008 SERVER (Domain Controller)
@@ -153,7 +153,7 @@ Edition from script of groups to work with active directory groups
 
 The file is found in /usr/lib/squid/wbinfo_group.pl
 
-File: [wbinfo_group.pl](https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/wbinfo_group.pl)
+File: [wbinfo_group.pl](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/wbinfo_group.pl)
 
 
 **Script for re-generate keytab**
@@ -162,7 +162,7 @@ Create .sh file
 
 `vim /etc/squid/refresh_keytab.sh`
 
-File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/blob/master/AccessControl/refresh_keytab.sh)
+File: [refresh_keytab.sh](https://github.com/marcellosquillante/APOLORepository/blob/master/AccessControl/refresh_keytab.sh)
 
 
 **Change file permission**
