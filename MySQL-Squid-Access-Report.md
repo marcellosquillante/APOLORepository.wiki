@@ -46,4 +46,4 @@ _**Instalar o MySQL Squid Access Report no Centos 6**_
 
 `vim mysar.sql`
 
-File: mysar.sql
+File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.sql)
