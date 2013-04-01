@@ -109,3 +109,25 @@ OU=ProxyLimits
 
 Mover os usuários ou grupos para o seu grupo de velocidade
 
+
+### Máquina do Proxy (CentOS 6) novamente
+
+Inicializar serviços:
+
+`service smb start`
+
+`service squid start`
+
+
+Se quiser debugar o squid, faça isso:
+
+`service squid stop`
+
+`squid -d2 -N`
+
+`ctrl + C para finalizar`
+
+
+Verificar se tudo está funcionando e ingressar a máquina no domínio:
+
+`net ads join -U Administrator`
