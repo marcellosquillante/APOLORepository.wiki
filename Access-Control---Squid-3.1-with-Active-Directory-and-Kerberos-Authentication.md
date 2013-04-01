@@ -9,18 +9,18 @@ Vou partir do princípio que o Active Directory (Windows Server 2008),CentOS 6, 
 
 ### Máquina do Proxy (CentOS 6)
 
-Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo:
+Atualizar o sernet repositório do samba, editar o arquivo /etc/yum.repos.d/sernet-samba.repo , e colar o conteúdo abaixo
 
 File: [sernet-samba.repo](https://github.com/marcellosquillante/AccessControl/blob/master/sernet-samba.repo)
 
-Depois limpar e recarregar o yum:
+Depois limpar e recarregar o yum
 
 `yum clean all`
 
 `yum check-update`
 
 
-**Instalando pacotes, samba, squid, kerberos:**
+**Instalando pacotes, samba, squid, kerberos**
 
 `yum -y install krb5-workstation krb5-libs squid `
 
@@ -28,7 +28,7 @@ Depois limpar e recarregar o yum:
 
 
 
-**Editar o /etc/nsswitch.conf:**
+**Editar o /etc/nsswitch.conf**
 
 `passwd:     files winbind`
 
@@ -40,7 +40,7 @@ Depois limpar e recarregar o yum:
 
 
 
-**Habilitar os pacotes no chkconfig:**
+**Habilitar os pacotes no chkconfig**
 
 `chkconfig smb on`
 
@@ -48,7 +48,7 @@ Depois limpar e recarregar o yum:
 
 
 
-**Checar as permissões:**
+**Checar as permissões**
 
 `chmod 750 /var/lib/samba/winbindd_privileged/`
 
@@ -62,17 +62,17 @@ a saída deverá ser essa: _srwxrwxrwx 1 root squid 0 Apr 16 15:04 pipe_
 
 
 
-**Configurar o Kerberos, editar o /etc/krb5.conf e colar isso:**
+**Configurar o Kerberos, editar o /etc/krb5.conf e colar isso**
 
 File: [krb5.conf](https://github.com/marcellosquillante/AccessControl/blob/master/krb5.conf)
 
 
-**Configurar o Samba, editar o /etc/samba/smb.conf e colar isso:**
+**Configurar o Samba, editar o /etc/samba/smb.conf e colar isso**
 
 File: [smb.conf](https://github.com/marcellosquillante/AccessControl/blob/master/smb.conf)
 
 
-**Configurar o squid, editar o /etc/squid/squid.conf e colar isso:**
+**Configurar o squid, editar o /etc/squid/squid.conf e colar isso**
 
 File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/master/squid.conf)
 
@@ -112,14 +112,14 @@ Mover os usuários ou grupos para o seu grupo de velocidade
 
 ### Máquina do Proxy (CentOS 6) novamente
 
-**Inicializar serviços:**
+**Inicializar serviços**
 
 `service smb start`
 
 `service squid start`
 
 
-**Se quiser debugar o squid, faça isso:**
+**Se quiser debugar o squid, faça isso**
 
 `service squid stop`
 
@@ -128,7 +128,7 @@ Mover os usuários ou grupos para o seu grupo de velocidade
 `ctrl + C para finalizar`
 
 
-**Verificar se tudo está funcionando e ingressar a máquina no domínio:**
+**Verificar se tudo está funcionando e ingressar a máquina no domínio**
 
 `net ads join -U Administrator`
 
@@ -144,7 +144,7 @@ Mover os usuários ou grupos para o seu grupo de velocidade
 `chmod g+r /etc/krb5.keytab`
 
 
-**Você pode explorar as chaves no arquivo /etc/krb5.keytab:**
+**Você pode explorar as chaves no arquivo /etc/krb5.keytab**
 
 `klist -ke`
 
@@ -180,7 +180,7 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 
 `5 0 * * * /etc/squid/refresh_keytab.sh`
 
-**Configurar seu squid no internet explorer ou outro navegador de sua preferência:**
+**Configurar seu squid no internet explorer ou outro navegador de sua preferência**
 
 host: proxy e a porta é 3128
 
