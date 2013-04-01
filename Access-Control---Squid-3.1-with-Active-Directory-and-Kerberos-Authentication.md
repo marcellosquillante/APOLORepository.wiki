@@ -170,3 +170,12 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 **Mudar as permissões do arquivo**
 
 `chmod a+x /etc/squid/refresh_keytab.sh`
+
+
+**Editar cron**
+
+`crontab -e`
+
+**Inserir no cron a execução desse script, para 00:05 todo dia regerar o keytab, ou um horário que desejar**
+
+`5 0 * * * /etc/squid/refresh_keytab.sh`
