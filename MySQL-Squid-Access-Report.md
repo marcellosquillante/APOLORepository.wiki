@@ -38,7 +38,7 @@ _**Install MySQL Squid Access Report on Centos 6**_
 
 `http://localhost/mysar`
 
-**Give access permission in mysql server to mysar**
+**Grant privileges in mysql server to mysar**
 
 `grant all privileges on mysar.* to 'mysar'@'proxy.seudominio.com.br' identified by 'suaSenha';`
 
@@ -50,7 +50,7 @@ File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/maste
 
 `source mysar.sql`
 
-**Após isso podemos configurar o config.ini**
+**After this, we can configure the config.ini**
 
 `cp /var/www/html/mysar/etc/config.ini.example /var/www/html/mysar/etc/config.ini`
 
@@ -58,13 +58,13 @@ File: [mysar.sql](https://github.com/marcellosquillante/AccessControl/blob/maste
 
 `dbUser = mysar`
 
-`dbPass = SUASENHA`
+`dbPass = YOURPASS`
 
-`dbHost = IPDOBANCO`
+`dbHost = DATABASEIPADDRESS`
 
 `dbName = mysar`
 
-Podemos configurar o diretório /var/www/html/mysar/smarty-tmp para ser escrito pelo processo do servidor web. Isso pode ser feito executando o seguinte, como root
+We can configure the directory /var/www/html/mysar/smarty-tmp to be write for process of server web. This can be done, executing the following command, as root
 
 `chown apache /var/www/html/mysar/smarty-tmp`
 
@@ -72,7 +72,7 @@ Podemos configurar o diretório /var/www/html/mysar/smarty-tmp para ser escrito 
 
 `rm -rf /var/www/html/mysar/www/install`
 
-Criar um novo arquivo /var/www/html/mysar/etc/mysar.cron
+Create a new file /var/www/html/mysar/etc/mysar.cron
 
 `rm -f /var/www/html/mysar/etc/mysar.cron`
 
@@ -80,7 +80,7 @@ Criar um novo arquivo /var/www/html/mysar/etc/mysar.cron
 
 File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron)
 
-**Instalar o pacote vixie-cron(é usado por crontab - cron.d) e faça o link**
+**Install the package vixie-cron(é usado por crontab - cron.d) and make link**
 
 `yum install vixie-cron`
 
@@ -88,4 +88,4 @@ File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/mast
 
 `/etc/init.d/crond start`
 
-**Acesse o sistema através do link _[http://localhost/mysar/](http://localhost/mysar/)_**
+**Access the system through link _[http://localhost/mysar/](http://localhost/mysar/)_**
