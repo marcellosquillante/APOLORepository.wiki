@@ -107,4 +107,5 @@ OU=ProxyLimits
 `BANDWIDTH_1000K`
 
 
-Continuar:-) em breve
+Mover os usuários ou grupos para o seu grupo de velocidade
+
