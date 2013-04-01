@@ -131,3 +131,19 @@ Se quiser debugar o squid, faça isso:
 Verificar se tudo está funcionando e ingressar a máquina no domínio:
 
 `net ads join -U Administrator`
+
+
+Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permissões do arquivo ou mova a chave para um diferente keytab e mude o init script
+
+`kinit administrator@SEUDOMINIO.COM.BR`
+
+`net ads keytab add HTTP -U administrator`
+
+`chown -R squid:squid /etc/krb5.keytab`
+
+`chmod g+r /etc/krb5.keytab`
+
+
+Você pode explorar as chaves no arquivo /etc/krb5.keytab:
+
+`klist -ke`
