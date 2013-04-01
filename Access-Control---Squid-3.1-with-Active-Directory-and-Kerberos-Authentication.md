@@ -149,7 +149,7 @@ Você pode explorar as chaves no arquivo /etc/krb5.keytab:
 `klist -ke`
 
 
-Trabalhando com grupos
+**Trabalhando com grupos**
 
 Alteração do script de grupos para funcionar o trabalho com grupos do active directory
 
