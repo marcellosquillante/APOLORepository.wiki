@@ -179,3 +179,15 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 **Inserir no cron a execução desse script, para 00:05 todo dia regerar o keytab, ou um horário que desejar**
 
 `5 0 * * * /etc/squid/refresh_keytab.sh`
+
+**Configurar seu squid no internet explorer ou outro navegador de sua preferência:**
+
+host: proxy e a porta é 3128
+
+**Inicializar o squid e os outros serviços**
+
+`service smb start`
+
+`service winbind start`
+
+`service squid start`
