@@ -79,3 +79,13 @@ Criar um novo arquivo /var/www/html/mysar/etc/mysar.cron
 `vim /var/www/html/mysar/etc/mysar.cron`
 
 File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron)
+
+**Instalar o pacote vixie-cron(é usado por crontab - cron.d) e faça o link**
+
+`yum install vixie-cron`
+
+`ln -s /var/www/html/mysar/etc/mysar.cron /etc/cron.d/mysar`
+
+`/etc/init.d/crond start`
+
+**Acesse o sistema através do link localhost/mysar/**
