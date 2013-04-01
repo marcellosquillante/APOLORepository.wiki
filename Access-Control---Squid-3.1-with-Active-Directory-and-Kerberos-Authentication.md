@@ -112,14 +112,14 @@ Mover os usuários ou grupos para o seu grupo de velocidade
 
 ### Máquina do Proxy (CentOS 6) novamente
 
-Inicializar serviços:
+**Inicializar serviços:**
 
 `service smb start`
 
 `service squid start`
 
 
-Se quiser debugar o squid, faça isso:
+**Se quiser debugar o squid, faça isso:**
 
 `service squid stop`
 
@@ -128,12 +128,12 @@ Se quiser debugar o squid, faça isso:
 `ctrl + C para finalizar`
 
 
-Verificar se tudo está funcionando e ingressar a máquina no domínio:
+**Verificar se tudo está funcionando e ingressar a máquina no domínio:**
 
 `net ads join -U Administrator`
 
 
-Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permissões do arquivo ou mova a chave para um diferente keytab e mude o init script
+**Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permissões do arquivo ou mova a chave para um diferente keytab e mude o init script**
 
 `kinit administrator@SEUDOMINIO.COM.BR`
 
@@ -144,7 +144,7 @@ Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permi
 `chmod g+r /etc/krb5.keytab`
 
 
-Você pode explorar as chaves no arquivo /etc/krb5.keytab:
+**Você pode explorar as chaves no arquivo /etc/krb5.keytab:**
 
 `klist -ke`
 
@@ -166,3 +166,7 @@ Criar o arquivo .sh
 
 File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/blob/master/refresh_keytab.sh)
 
+
+**Mudar as permissões do arquivo**
+
+`chmod a+x /etc/squid/refresh_keytab.sh`
