@@ -5,7 +5,7 @@ ex:
 
 `visible_hostname Proxy`
 
-I will assume that Active Directory (Windows Server 2008), CentOS 6, NTP, that are correctly installed.
+I will assume that Active Directory (Windows Server 2008), CentOS 6, NTP, are correctly installed.
 
 ### Proxy Machine (CentOS 6)
 
