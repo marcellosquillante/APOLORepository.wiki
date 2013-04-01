@@ -147,3 +147,12 @@ Tenha certeza de que o squid possa ler o keytab file: use uma ACL, mude as permi
 Você pode explorar as chaves no arquivo /etc/krb5.keytab:
 
 `klist -ke`
+
+
+Trabalhando com grupos
+
+Alteração do script de grupos para funcionar o trabalho com grupos do active directory
+
+O arquivo fica localizado em /usr/lib/squid/wbinfo_group.pl
+
+File: [wbinfo_group.pl](https://github.com/marcellosquillante/AccessControl/blob/master/wbinfo_group.pl)
