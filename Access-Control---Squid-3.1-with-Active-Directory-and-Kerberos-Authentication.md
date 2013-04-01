@@ -79,7 +79,7 @@ File: [squid.conf](https://github.com/marcellosquillante/AccessControl/blob/mast
 ### WINDOWS 2008 SERVER (Domain Controller)
 
 
-Create a "OU" named ProxyLimits?. ( Obs: can create this OU in anywhere)
+Create an "OU" named ProxyLimits?. ( Obs: can create this OU in anywhere)
 OU=ProxyLimits
 
 
@@ -116,7 +116,7 @@ Move the users and groups for your bandwidth group
 `service squid start`
 
 
-**If want debugging squid, make this**
+**If you want debugging squid, make this**
 
 `service squid stop`
 
@@ -130,7 +130,7 @@ Move the users and groups for your bandwidth group
 `net ads join -U Administrator`
 
 
-**Be sure that squid can read the keytab file: use a ACL, and change permissions from file or move the key for a different keytab and change init script**
+**Be sure that squid can read the keytab file: use an ACL, and change permissions from file or move the key for a different keytab and change init script**
 
 `kinit administrator@YOURDOMAIN.COM.BR`
 
@@ -173,7 +173,7 @@ File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/bl
 
 `crontab -e`
 
-**Insert into cron a execution script, for at 00:05 o´clock all day to generate keytab, or an hour what you want**
+**Insert into cron an execution script, for at 00:05 o´clock all day to generate keytab, or an hour what you want**
 
 `5 0 * * * /etc/squid/refresh_keytab.sh`
 
