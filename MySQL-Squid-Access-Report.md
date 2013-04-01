@@ -78,4 +78,4 @@ Criar um novo arquivo /var/www/html/mysar/etc/mysar.cron
 
 `vim /var/www/html/mysar/etc/mysar.cron`
 
-File: [https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron](mysar.cron)
+File: [mysar.cron](https://github.com/marcellosquillante/AccessControl/blob/master/mysar.cron)
