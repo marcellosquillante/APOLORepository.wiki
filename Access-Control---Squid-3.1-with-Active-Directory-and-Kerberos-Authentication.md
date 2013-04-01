@@ -141,39 +141,39 @@ Move the users and groups for your bandwidth group
 `chmod g+r /etc/krb5.keytab`
 
 
-**Você pode explorar as chaves no arquivo /etc/krb5.keytab**
+**You can explore the file keys: /etc/krb5.keytab**
 
 `klist -ke`
 
 
-**Trabalhando com grupos**
+**Working with groups**
 
-Alteração do script de grupos para funcionar o trabalho com grupos do active directory
+Edition from script of groups to work with active directory groups
 
-O arquivo fica localizado em /usr/lib/squid/wbinfo_group.pl
+The file is found in /usr/lib/squid/wbinfo_group.pl
 
 File: [wbinfo_group.pl](https://github.com/marcellosquillante/AccessControl/blob/master/wbinfo_group.pl)
 
 
-**Script para regerar o keytab**
+**Script for re-generate keytab**
 
-Criar o arquivo .sh
+Create .sh file
 
 `vim /etc/squid/refresh_keytab.sh`
 
 File: [refresh_keytab.sh](https://github.com/marcellosquillante/AccessControl/blob/master/refresh_keytab.sh)
 
 
-**Mudar as permissões do arquivo**
+**Change file permission**
 
 `chmod a+x /etc/squid/refresh_keytab.sh`
 
 
-**Editar cron**
+**Edit cron**
 
 `crontab -e`
 
-**Inserir no cron a execução desse script, para 00:05 todo dia regerar o keytab, ou um horário que desejar**
+**Insert into cron a execution script, for at 00:05 o´clock all day to generate keytab, or an hour what you want**
 
 `5 0 * * * /etc/squid/refresh_keytab.sh`
 
